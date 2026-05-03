@@ -1,0 +1,18 @@
+{
+  "name": "strudel-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "fmt": "prettier --write \"patterns/**/*.js\""
+  },
+  "dependencies": {
+    "@strudel/repl": "^1.3.0",
+    "chokidar": "^3.6.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}
